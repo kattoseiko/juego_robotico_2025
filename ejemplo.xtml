@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Juego Robótico</title>
+    <style>
+<div>
+<label>DIRECCION</label>
+<input type="text" id="dir" name="dir" placeholder="Ingrese
+required >
+<div>
+<div>
+<label>CIUDAD</label>
+<select name="ciudad" id="ciudad">
+<option value="POTOSI">POTOSI</option>
+<option value="ORURO">ORURO</option>
+<option value="COCHABAMBA">COCHABAMBA</option>
+<option value="LA PAZ">LA PAZ</option>
+<option value="SANTA CRUZ" selected>SANTA CRUZ</option>
+<option value="TARIJA">TARIJA</option>
+</select>
+</div>
